@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <form action="">
+      <fieldset>
+        <legend>Student Details</legend>
+        <label for="username">Username</label>
+        <input type="text" id="username" required /> <br />
+        <br />
+        <label for="email">Email Id</label>
+        <input type="email" id="email" /> <br /><br />
+        <label for="">Password</label>
+        <input type="password" placeholder="Enter Password" />
+        <br /><br />
+        <label for="">Age</label>
+        <!-- min max -->
+        <input type="number" min="18" max="56" />
+        <br /><br />
+        <label for="">D.O.B</label>
+        <input type="date" min="2000-09-01" max="2026-12-01" />
+        <br /><br />
+        <label for="">Linkedin Profile</label>
+        <input type="url" /> <br /><br />
+        <label for="">Select your gender</label><br />
+        <!-- name="" value must be same for all radio -->
+        <input type="radio" id="male" name="male" />
+        <label for="male">Male</label> <br />
+        <input type="radio" id="female" name="male" />
+        <label for="female">Female</label>
+        <br />
+        <input type="radio" id="other" name="male" />
+        <label for="other">Other</label> <br />
+        <br />
+        <label for="">Skills:</label> <br />
+        <input type="checkbox" />
+        <label for="">Python</label> <br />
+        <input type="checkbox" />
+        <label for="">C++</label> <br />
+        <input type="checkbox" /> <label for="">Java</label> <br />
+        <input type="checkbox" />
+        <label for="">React</label> <br /><br />
+        <label for="">Address</label> <br />
+        <textarea
+          name=""
+          id=""
+          placeholder="Please enter complete address"
+          rows="5"
+          cols="30"
+        ></textarea>
+
+        <br /><br />
+        <input type="submit" />
+        <input type="reset" />
+      </fieldset>
+    </form>
+  </body>
+</html>
+<!-- 
+text -> name,id,designation,course,username,...
+email -> email id
+password -> password
+number -> numeric digit
+file -> file/document upload
+date -> dob,today's date
+datetime-local -> date with time
+radio -> radio button (single selection)
+checkbox -> multiple selection
+tel -> mobile number (pattern="")
+url -> 
+submit -> form submit(page refresh/reload)
+-->

@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Registration & Feedback Form</title>
+</head>
+<body>
+    <h2>Registration &amp; Feedback Form</h2>
+    <form action="#" method="post">
+        <table border="1" cellpadding="8" cellspacing="0">
+            <tr>
+                <th colspan="2" align="left">Registration Details</th>
+            </tr>
+            <tr>
+                <td><label for="fullname">Full Name:</label></td>
+                <td><input type="text" id="fullname" name="fullname" required></td>
+            </tr>
+            <tr>
+                <td><label for="email">Email Address:</label></td>
+                <td><input type="email" id="email" name="email" required></td>
+            </tr>
+            <tr>
+                <td><label for="phone">Phone Number:</label></td>
+                <td><input type="tel" id="phone" name="phone"></td>
+            </tr>
+            <tr>
+                <td><label for="regid">Registration / Roll ID:</label></td>
+                <td><input type="text" id="regid" name="regid"></td>
+            </tr>
+            <tr>
+                <td><label for="course">Course / Batch:</label></td>
+                <td>
+                    <select id="course" name="course">
+                        <option value="">-- Select Course --</option>
+                        <option value="python">Python Full Stack</option>
+                        <option value="web">Web Development</option>
+                        <option value="data">Data Analytics</option>
+                        <option value="other">Other</option>
+                    </select>
+                </td>
+            </tr>
+            <tr>
+                <td><label>Gender:</label></td>
+                <td>
+                    <input type="radio" id="male" name="gender" value="male">
+                    <label for="male">Male</label>
+                    <input type="radio" id="female" name="gender" value="female">
+                    <label for="female">Female</label>
+                    <input type="radio" id="other" name="gender" value="other">
+                    <label for="other">Other</label>
+                </td>
+            </tr>
+            <tr>
+                <th colspan="2" align="left">Feedback Details</th>
+            </tr>
+            <tr>
+                <td><label>Overall Rating:</label></td>
+                <td>
+                    <input type="radio" id="r1" name="rating" value="1">
+                    <label for="r1">1 (Poor)</label>
+                    <input type="radio" id="r2" name="rating" value="2">
+                    <label for="r2">2</label>
+                    <input type="radio" id="r3" name="rating" value="3">
+                    <label for="r3">3 (Average)</label>
+                    <input type="radio" id="r4" name="rating" value="4">
+                    <label for="r4">4</label>
+                    <input type="radio" id="r5" name="rating" value="5">
+                    <label for="r5">5 (Excellent)</label>
+                </td>
+            </tr>
+            <tr>
+                <td><label>What did you like?</label></td>
+                <td>
+                    <input type="checkbox" id="teaching" name="liked" value="teaching">
+                    <label for="teaching">Teaching Quality</label><br>
+                    <input type="checkbox" id="material" name="liked" value="material">
+                    <label for="material">Study Material</label><br>
+                    <input type="checkbox" id="lab" name="liked" value="lab">
+                    <label for="lab">Practical / Lab Sessions</label>
+                </td>
+            </tr>
+            <tr>
+                <td><label for="comments">Additional Feedback:</label></td>
+                <td>
+                    <textarea id="comments" name="comments" rows="4" cols="35" placeholder="Share your feedback here.."></textarea>
+                </td>
+            </tr>
+            <tr>
+                <td colspan="2" align="center">
+                    <input type="submit" value="Submit Feedback">
+                    <input type="reset" value="Reset">
+                </td>
+            </tr>
+
+        </table>
+    </form>
+
+</body>
+</html>

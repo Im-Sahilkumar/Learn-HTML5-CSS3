@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <h1>Introduction to Lists in HTML</h1>
+    <h3><u>Unordered List</u></h3>
+    <ul>
+      <li>HTML</li>
+      <li>CSS</li>
+      <li>JS</li>
+    </ul>
+    <h4>Type attribute</h4>
+    <ul type="square">
+      <li>Web designing</li>
+      <li>Graphic Designing</li>
+      <li>Android Development</li>
+      <li>Software Testing</li>
+    </ul>
+    <h3><u>Ordered List</u></h3>
+    <ol>
+      <li>Web designing</li>
+      <li>Graphic Designing</li>
+      <li>Android Development</li>
+      <li>Software Testing</li>
+    </ol>
+    <h4>Type attribute</h4>
+    <ol type="I">
+      <li>Web designing</li>
+      <li>Graphic Designing</li>
+      <li>Android Development</li>
+      <li>Software Testing</li>
+    </ol>
+    <h4>Reversed attribute</h4>
+    <ol reversed>
+      <li>Web designing</li>
+      <li>Graphic Designing</li>
+      <li>Android Development</li>
+      <li>Software Testing</li>
+    </ol>
+    <h4>Start Attribute</h4>
+    <ol start="10">
+      <li>Web designing</li>
+      <li>Graphic Designing</li>
+      <li>Android Development</li>
+      <li>Software Testing</li>
+    </ol>
+    <ol type="I" start="5" reversed>
+      <li>Web designing</li>
+      <li>Graphic Designing</li>
+      <li>Android Development</li>
+      <li>Software Testing</li>
+    </ol>
+    <hr />
+    <!-- Nested List: List inside list -->
+    <ul>
+      <li>
+        Frontend
+        <!-- nested list will be created here -->
+        <ul>
+          <li><mark>Html</mark></li>
+          <li>Css</li>
+          <li>
+            Js
+            <ul>
+              <li>React</li>
+              <li>Angular</li>
+            </ul>
+          </li>
+          <li>Bootstrap</li>
+          <li>React</li>
+        </ul>
+      </li>
+      <li>Backend</li>
+      <li>
+        Database
+        <ol>
+          <li>MySQL</li>
+          <li>MongoDb</li>
+        </ol>
+      </li>
+    </ul>
+
+    <dl>
+      <dt><b>HTML</b></dt>
+      <dd>HTML is used to create webpages & structure.</dd>
+      <dt><b>CSS</b></dt>
+      <dd>CSS is used to add styles in webpages.</dd>
+    </dl>
+  </body>
+</html>
+<!-- 
+1. Ordered List: ol, li(list item)
+type="1/A/a/I/i"
+reversed
+start="specific number"
+2. Unordered List: ul, li
+type="square/circle/none"
+3. Description/Defination list: dl, dt(decsription term), dd(description defination)
+
+li*4
+p*3
+-->
