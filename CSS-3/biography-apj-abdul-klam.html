@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>A. P. J. Abdul Kalam - Wikipedia</title>
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      background-color: #1e1e1e;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Lato, Helvetica, Arial, sans-serif;
+      color: #202122;
+      line-height: 1.5;
+      padding: 20px;
+    }
+
+    /* Single compulsory div acting as the main Wikipedia page container */
+    .page-container {
+      max-width: 850px;
+      margin: 0 auto;
+      background-color: #ffffff;
+      padding: 35px 45px 50px;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.4);
+    }
+
+    /* Wikipedia Wordmark Header */
+    header {
+      margin-bottom: 12px;
+    }
+
+    .wiki-logo {
+      font-family: "Linux Libertine", "Georgia", "Times New Roman", serif;
+      font-size: 20px;
+      letter-spacing: 0.5px;
+      line-height: 1.1;
+      display: inline-block;
+      margin-bottom: 10px;
+    }
+
+    .wiki-logo span {
+      font-size: 25px;
+    }
+
+    .wiki-tagline {
+      display: block;
+      font-family: "Linux Libertine", "Georgia", "Times New Roman", serif;
+      font-size: 10px;
+      letter-spacing: 0.3px;
+      color: #54595d;
+      text-align: center;
+    }
+
+    h1 {
+      font-family: "Linux Libertine", "Georgia", "Times New Roman", serif;
+      font-size: 28px;
+      font-weight: normal;
+      border-bottom: 1px solid #a2a9b1;
+      padding-bottom: 4px;
+      margin-bottom: 6px;
+    }
+
+    /* Status Icons Row (Good Article + Semi-protected lock) */
+    .status-icons {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      margin-bottom: 18px;
+    }
+
+    .icon-good {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 16px;
+      height: 16px;
+      border-radius: 50%;
+      background-color: #2e8b57;
+      color: #fff;
+      font-weight: bold;
+      font-size: 12px;
+    }
+
+    .icon-lock {
+      font-size: 14px;
+      color: #54595d;
+    }
+
+    /* Infobox (Floated right so main article text wraps naturally around it) */
+    aside.infobox {
+      float: right;
+      width: 265px;
+      margin: 0 0 15px 22px;
+      border: 1px solid #a2a9b1;
+      background-color: #f8f9fa;
+      padding: 4px;
+      font-size: 12px;
+      line-height: 1.35;
+    }
+
+    .infobox table {
+      width: 100%;
+      border-collapse: collapse;
+    }
+
+    .infobox-title {
+      font-size: 14.5px;
+      font-weight: bold;
+      text-align: center;
+      padding: 4px 0 6px;
+    }
+
+    .infobox-image {
+      text-align: center;
+      padding-bottom: 6px;
+    }
+
+    .infobox-image img {
+      width: 215px;
+      height: 255px;
+      object-fit: cover;
+      border: 1px solid #c8ccd1;
+      display: block;
+      margin: 0 auto 4px;
+      background-color: #5b79a6;
+    }
+
+    .infobox-caption {
+      font-size: 11px;
+      color: #202122;
+    }
+
+    .infobox-header {
+      background-color: #dce4f2;
+      font-weight: bold;
+      text-align: center;
+      padding: 3px 6px;
+      font-size: 12px;
+    }
+
+    .infobox-subheader {
+      text-align: center;
+      font-weight: bold;
+      padding: 4px 0 1px;
+    }
+
+    .infobox-tenure {
+      text-align: center;
+      padding-bottom: 5px;
+    }
+
+    .infobox th {
+      text-align: left;
+      vertical-align: top;
+      padding: 3px 6px 3px 4px;
+      width: 42%;
+      font-weight: bold;
+    }
+
+    .infobox td {
+      text-align: left;
+      vertical-align: top;
+      padding: 3px 4px;
+    }
+
+    /* Main Article Typography & Links */
+    article p {
+      font-size: 13.5px;
+      margin-bottom: 13px;
+      text-align: justify;
+    }
+
+    a {
+      color: #0645ad;
+      text-decoration: none;
+      border-bottom: 1px dotted #a2a9b1;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+
+    sup {
+      font-size: 10px;
+      line-height: 0;
+    }
+
+    sup a {
+      border-bottom: none;
+    }
+
+    .ipa {
+      background-color: #f8f9fa;
+      padding: 0 2px;
+      font-family: "Lucida Sans Unicode", "Arial Unicode MS", sans-serif;
+    }
+
+    h2 {
+      font-family: "Linux Libertine", "Georgia", "Times New Roman", serif;
+      font-size: 20px;
+      font-weight: normal;
+      border-bottom: 1px solid #a2a9b1;
+      padding-bottom: 3px;
+      margin: 22px 0 10px;
+    }
+
+    /* Clear float at the end of the single div */
+    .page-container::after {
+      content: "";
+      display: table;
+      clear: both;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Compulsory 1 <div> element -->
+  <div class="page-container">
+    <header>
+      <p class="wiki-logo">
+        <span>The Biography</span>
+      </p>
+      <h1>A. P. J. Abdul Kalam</h1>
+      <p class="status-icons">
+        <span class="icon-good" title="Good article">+</span>
+        <span class="icon-lock" title="Semi-protected">&#128274;</span>
+      </p>
+    </header>
+
+    <aside class="infobox">
+      <table>
+        <tr>
+          <th colspan="2" class="infobox-title">A. P. J. Abdul Kalam</th>
+        </tr>
+        <tr>
+          <td colspan="2" class="infobox-image">
+            <img src="https://voices.shortpedia.com/wp-content/uploads/2021/06/APJ-Abdul-Kalam-1200x900-1.jpg" alt="A. P. J. Abdul Kalam Official portrait, 2002">
+            <span class="infobox-caption">Official portrait, 2002</span>
+          </td>
+        </tr>
+        <tr>
+          <td colspan="2" class="infobox-header">11th President of India</td>
+        </tr>
+        <tr>
+          <td colspan="2" class="infobox-subheader">In office</td>
+        </tr>
+        <tr>
+          <td colspan="2" class="infobox-tenure">25 July 2002 &ndash; 25 July 2007</td>
+        </tr>
+        <tr>
+          <th>Prime Minister</th>
+          <td>
+            <p>
+                Atal Bihari Vajpayee
+            </p><br>
+            <a href="#">Manmohan Singh</a>
+          </td>
+        </tr>
+        <tr>
+          <th>Vice President</th>
+          <td>
+            <a href="#">Krishan Kant</a><br>
+            <a href="#">Bhairon Singh Shekhawat</a>
+          </td>
+        </tr>
+        <tr>
+          <th>Preceded by</th>
+          <td><a href="#">K. R. Narayanan</a></td>
+        </tr>
+        <tr>
+          <th>Succeeded by</th>
+          <td><a href="#">Pratibha Patil</a></td>
+        </tr>
+        <tr>
+          <td colspan="2" class="infobox-header">
+            <a href="#" style="color:#202122;">1st Principal Scientific Adviser to the Government of India</a>
+          </td>
+        </tr>
+        <tr>
+          <td colspan="2" class="infobox-subheader">In office</td>
+        </tr>
+        <tr>
+          <td colspan="2" class="infobox-tenure">November 1999 &ndash; November 2001</td>
+        </tr>
+        <tr>
+          <th>President</th>
+          <td><a href="#">K. R. Narayanan</a></td>
+        </tr>
+        <tr>
+          <th>Prime Minister</th>
+          <td><a href="#">Atal Bihari Vajpayee</a></td>
+        </tr>
+        <tr>
+          <th>Preceded by</th>
+          <td><em>Office established</em></td>
+        </tr>
+        <tr>
+          <th>Succeeded by</th>
+          <td><a href="#">Rajagopala Chidambaram</a></td>
+        </tr>
+        <tr>
+          <td colspan="2" class="infobox-header">Personal details</td>
+        </tr>
+        <tr>
+          <th>Born</th>
+          <td>
+            15 October 1931<br>
+            <a href="#">Rameswaram</a>,
+          </td>
+        </tr>
+      </table>
+    </aside>
+
+    <article>
+      <p>
+        Avul Pakir Jainulabdeen Abdul Kalam BR (/ˈɑːbdəl kəˈlɑːm/ 🔊 listen); 15 October 1931 – 27 July 2015) was an Indian aerospace scientist and statesman who served as the 11th president of India from 2002 to 2007. He was born and raised in Rameswaram, Tamil Nadu and studied physics and aerospace engineering. He spent the next four decades as a scientist and science administrator, mainly at the Defence Research and Development Organisation
+        <p>
+Born and raised in a Muslim family in Rameswaram, Tamil Nadu, Kalam studied physics and aerospace engineering. He spent the next four decades as a scientist and science administrator, mainly at the Defence Research and Development Organisation (DRDO) and Indian Space Research Organisation (ISRO) and was intimately involved in India's civilian space programme and military missile development efforts. He is popularly known as the "Missile Man of India" for his work on the development of ballistic missile and launch vehicle technology. He also played a pivotal organisational, technical, and political role in Pokhran-II nuclear tests in 1998, India's second such test after the first test in 1974.
+
+Kalam was elected as the president of India in 2002 with the support of both the ruling Bharatiya Janata Party and the then-opposition Indian National Congress. He was widely referred to as the "People's President". He engaged in teaching, writing and public service after his presidency. While delivering a lecture at IIM Shillong, Kalam collapsed and died from an apparent cardiac arrest on 27 July 2015, aged 83. Thousands attended the funeral ceremony held in his hometown of Rameswaram, where he was buried with full state honours. A memorial was inaugurated near his home town in 2017.
+        </p> 
+        <P>
+            Early life and education
+Avul Pakir Jainulabdeen Abdul Kalam was born on 15 October 1931 to a Tamil Muslim family in the pilgrimage centre of Rameswaram on Pamban Island, Madras Presidency (now in the Indian state of Tamil Nadu).[3][4] His father, Jainulabdeen Marakayar, was a boat owner and imam of a local mosque,[5] and his mother, Ashiamma, was a housewife.[6][7] His father owned a boat that ferried Hindu pilgrims between Rameswaram and Dhanushkodi.
+        </P>
+        <p>
+            Kalam was the youngest of four brothers and a sister in the family.[10][11][12] His ancestors had been wealthy Marakayar traders and landowners, with numerous properties and large tracts of land. Marakayar are a Muslim ethnic group found in coastal Tamil Nadu and Sri Lanka who claim descent from Arab traders and local women. The family business had involved trading goods and transporting passengers between the Indian mainland and the Pamban Island and to and from Sri Lanka. With the opening of the Pamban Bridge connecting Pamban Island to mainland India in 1914, the businesses failed. As a result, apart from the ancestral home, the other family fortune and properties were lost by the 1920s, and the family was poverty-stricken by the time Kalam was born. As a young boy, he delivered newspapers to support the family's meagre income
+        </p>
