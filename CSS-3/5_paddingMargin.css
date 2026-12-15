@@ -1,0 +1,48 @@
+* {
+  padding: 0;
+  margin: 0;
+}
+.box {
+  border: 2px solid;
+  text-align: justify;
+  /* padding: 15px; */
+}
+.box1 {
+  padding: 10px 5px 0px 15px;
+}
+
+.box2 {
+  padding: 20px 0px;
+}
+h1 {
+  border: 1px solid;
+  /* padding: 10px 0px 10px 5px; */
+  padding-top: 20px;
+}
+.mainBox {
+  background-color: lightgreen;
+  padding: 10px;
+}
+.boxM {
+  background-color: lightpink;
+  border: 1px solid;
+  padding: 15px;
+}
+.box3 {
+  margin: 10px 20px 30px 40px;
+}
+.box4 {
+  margin: 20px 0px;
+}
+.div1 {
+  height: 100px;
+  width: 45%;
+  background-color: lightseagreen;
+}
+.div2 {
+  height: 100px;
+  width: 45%;
+  background-color: lightsalmon;
+  margin-left: 48%;
+  margin-top: -100px;
+}
