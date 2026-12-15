@@ -1,0 +1,46 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+.Click {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #f4f6f9;
+}
+
+.Click button {
+    padding: 12px 28px;
+    font-size: 16px;
+    font-weight: 600;
+    color: #ffffff;
+    background-color: #2563eb;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    /* Clear layered shadow */
+    box-shadow: 0 8px 20px rgba(37, 99, 235, 0.35), 0 3px 6px rgba(0, 0, 0, 0.12);
+    transition: background-color 0.25s ease, transform 0.15s ease, box-shadow 0.25s ease;
+}
+
+.Click button:hover {
+    background-color: #1d4ed8;
+    transform: translateY(-2px);
+    /* Hover par shadow aur gehri hogi */
+    box-shadow: 0 12px 26px rgba(37, 99, 235, 0.45), 0 6px 10px rgba(0, 0, 0, 0.16);
+}
+
+.Click button:active {
+    transform: translateY(1px);
+    /* Click karne par shadow kam hogi */
+    box-shadow: 0 2px 6px rgba(37, 99, 235, 0.25), 0 1px 3px rgba(0, 0, 0, 0.1);
+}
+
+.Click button:focus-visible {
+    outline: 3px solid #93c5fd;
+    outline-offset: 2px;
+}
