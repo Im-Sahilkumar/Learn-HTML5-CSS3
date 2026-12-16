@@ -1,0 +1,190 @@
+<!--
+1- create a button that changes its background color on hover and active states?
+2- create an input field that changes its border color frame focus?
+3- input five stident names and style first and last and 3rd names diffenrentially?
+4- create a table with different background color for odd and even rows?
+5- change the first letter of paragraph to blue with font size 30?
+-->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CSS Selectors & Pseudo-Classes</title>
+</head>
+<style>
+    body {
+  font-family: system-ui, -apple-system, sans-serif;
+  line-height: 1.6;
+  max-width: 600px;
+  margin: 2rem auto;
+  padding: 0 1rem;
+  color: #222;
+}
+
+section {
+  margin-bottom: 2rem;
+  padding-bottom: 1.5rem;
+  border-bottom: 1px solid #e0e0e0;
+}
+
+/* 1. Button hover and active states */
+.interactive-btn {
+  background-color: #0066cc;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  font-size: 16px;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+.interactive-btn:hover {
+  background-color: #004c99; /* Darker blue on hover */
+}
+
+.interactive-btn:active {
+  background-color: #002b59; /* Deep navy when actively clicked */
+}
+
+/* 2. Input field border color on focus */
+.focus-input {
+  padding: 10px;
+  font-size: 16px;
+  border: 2px solid #cccccc;
+  border-radius: 5px;
+  outline: none; /* Removes default browser focus ring so border color stands out */
+  transition: border-color 0.2s ease;
+}
+
+.focus-input:focus {
+  border-color: #28a745; /* Changes border to green on focus */
+}
+
+/* 3. Styling 1st, 3rd, and last student names differently */
+.student-list {
+  padding-left: 20px;
+}
+
+.student-list li {
+  margin: 6px 0;
+  font-size: 16px;
+}
+
+.student-list li:first-child {
+  color: #d9534f;
+  font-weight: bold;
+  text-decoration: underline;
+}
+
+.student-list li:nth-child(3) {
+  color: #0275d8;
+  font-style: italic;
+  background-color: #e6f2ff;
+  padding: 2px 6px;
+  border-radius: 4px;
+}
+
+.student-list li:last-child {
+  color: #5cb85c;
+  font-weight: bold;
+  text-transform: uppercase;
+}
+
+/* 4. Table with different background colors for odd and even rows */
+.striped-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.striped-table th,
+.striped-table td {
+  border: 1px solid #dddddd;
+  padding: 10px;
+  text-align: left;
+}
+
+.striped-table th {
+  background-color: #333333;
+  color: white;
+}
+
+.striped-table tbody tr:nth-child(odd) {
+  background-color: #f9f9f9; /* Light gray for odd rows */
+}
+
+.striped-table tbody tr:nth-child(even) {
+  background-color: #dceeff; /* Soft blue for even rows */
+}
+
+/* 5. First letter of paragraph in blue with 30px font size */
+.styled-paragraph::first-letter {
+  color: blue;
+  font-size: 30px;
+  font-weight: bold;
+}
+
+</style>
+<body>
+  <section>
+    <h3>1. Interactive Button</h3>
+    <button class="interactive-btn">Click or Hover Me</button>
+  </section>
+  <section>
+    <h3>2. Focus Input Field</h3>
+    <input type="text" class="focus-input" placeholder="Click here to focus...">
+  </section>
+    <section>
+    <h3>3. Student Names</h3>
+    <ul class="student-list">
+      <li>Aarav Sharma</li>   
+      <li>Diya Patel</li>    
+      <li>Rohan Verma</li>    
+      <li>Ananya Iyer</li>    
+      <li>Kabir Singh</li>  
+    </ul>
+  </section>
+  <section>
+    <h3>4. Striped Table</h3>
+    <table class="striped-table">
+      <thead>
+        <tr>
+          <th>Roll No</th>
+          <th>Subject</th>
+          <th>Grade</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>101</td>
+          <td>Mathematics</td>
+          <td>A+</td>
+        </tr>
+        <tr>
+          <td>102</td>
+          <td>Physics</td>
+          <td>A</td>
+        </tr>
+        <tr>
+          <td>103</td>
+          <td>Chemistry</td>
+          <td>B+</td>
+        </tr>
+        <tr>
+          <td>104</td>
+          <td>Computer Science</td>
+          <td>A+</td>
+        </tr>
+      </tbody>
+    </table>
+  </section>
+  <section>
+    <h3>5. Drop Cap Paragraph</h3>
+    <p class="styled-paragraph">
+      Cascading Style Sheets allow you to target specific states and parts of an element without adding extra HTML tags. Pseudo-classes handle states like hover and focus, while pseudo-elements style specific parts like the first letter.
+    </p>
+  </section>
+
+</body>
+</html>

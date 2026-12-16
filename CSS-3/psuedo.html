@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <style>
+      button {
+        color: darkblue;
+        font-weight: bold;
+        border: none;
+        padding: 8px;
+        border-radius: 10px;
+      }
+      button:hover {
+        background-color: darkblue;
+        color: white;
+        padding: 9px;
+      }
+      .anchor:link {
+        color: red;
+        text-decoration: none;
+      }
+      .anchor:hover {
+        color: blue;
+        text-decoration: underline;
+      }
+      .anchor:visited {
+        color: black;
+      }
+      .anchor:active {
+        color: green;
+      }
+      input:focus {
+        background-color: yellow;
+        border: 3px solid green;
+        outline: none;
+      }
+      /* li{
+        color: red;
+      } */
+      li:first-child {
+        color: red;
+      }
+      li:last-child {
+        color: green;
+      }
+      li:nth-child(2) {
+        color: blue;
+      }
+      li:nth-child(odd) {
+        background-color: lightpink;
+      }
+      li:nth-child(even) {
+        background-color: lightblue;
+      }
+      input:checked + label {
+        color: green;
+        font-weight: bold;
+      }
+      /* label {
+        color: green;
+        font-weight: bold;
+      } */
+
+      .para1::first-letter {
+        color: red;
+        font-size: 40px;
+        font-weight: bold;
+      }
+      .para::first-line {
+        color: blue;
+        font-weight: bold;
+      }
+      h2::before {
+        content: "* ";
+        color: red;
+      }
+      h2::after {
+        content: " *";
+        color: red;
+      }
+      input::placeholder {
+        color: darkred;
+        font-style: italic;
+      }
+      li::marker {
+        color: red;
+        font-size: 20px;
+      }
+    </style>
+  </head>
+  <body>
+    <button>Click Me</button> <br />
+    <a href="https://www.linkedin.com" class="anchor">Example.com</a>
+    <br /><br />
+    <input type="text" />
+    <hr />
+    <ul>
+      <li>Html</li>
+      <li>Css</li>
+      <li>JavaScript</li>
+      <li>React</li>
+    </ul>
+    <hr />
+    <input type="checkbox" id="terms" />
+    <label for="terms">Accept Terms and Conditions</label>
+    <hr />
+    <hr />
+    <p class="para1">Welcome to CSS Programming.</p>
+    <p class="para">
+      Lorem ipsum dolor, sit amet consectetur adipisicing elit. <br />
+      Deserunt veniam aut labore a minus, hic fugiat commodi, soluta
+      perspiciatis, sunt odit. <br />
+      Possimus, blanditiis repellendus quod iste sint quisquam cum consectetur!
+    </p>
+    <h2>Welcome</h2>
+    <input type="text" placeholder="Enter your name" />
+    <hr />
+    <ul>
+      <li>Html</li>
+      <li>Css</li>
+      <li>JavaScript</li>
+      <li>React</li>
+    </ul>
+  </body>
+</html>
