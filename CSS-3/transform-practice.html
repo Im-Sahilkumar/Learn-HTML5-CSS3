@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Transform & Hover Effects</title>
+    <style>
+        .body {
+            color: black;
+            background-color: black;
+        }
+        .container {
+            width: 340px;
+            padding: 40px 20px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 35px;
+            border-radius: 4px;
+        }
+        .box {
+            width: 140px;
+            height: 140px;
+            border-radius: 10px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            color:black;
+            font-size: 18px;
+            font-weight: bold;
+            cursor: pointer;
+            transition: transform 0.4s ease, box-shadow 0.4s ease, background-color 0.4s ease;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+        }
+        .translate-box {
+            background-color: #469af8;
+            transform: translateX(35px); 
+        }
+
+        .translate-box:hover {
+            transform: translateX(35px) translateY(-12px) scale(1.05);
+            box-shadow: 0 12px 20px rgba(70, 154, 248, 0.4);
+        }
+        .rotate-box {
+            background-color: #3607a6;
+            transform: rotate(45deg);
+        }
+
+        .rotate-box:hover {
+            transform: rotate(0deg) scale(1.08);
+            box-shadow: 0 12px 20px rgba(54, 7, 166, 0.4);
+        }
+        .skew-box {
+            background-color: #7900c2;
+            transform: skew(20deg, 10deg);
+        }
+
+        .skew-box:hover {
+            transform: skew(0deg, 0deg) scale(1.08);
+            box-shadow: 0 12px 20px rgba(121, 0, 194, 0.4);
+        }
+        .hover-box {
+            background-color: #ff218c;
+        }
+
+        .hover-box:hover {
+            transform: scale(1.12) rotate(-5deg);
+            background-color: #e60073;
+            box-shadow: 0 12px 24px rgba(255, 33, 140, 0.45);
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <div class="box translate-box">Translate</div>
+        <div class="box rotate-box">Rotate</div>
+        <div class="box skew-box">Skew</div>
+        <div class="box hover-box">Hover Me</div>
+    </div>
+
+</body>
+</html>
