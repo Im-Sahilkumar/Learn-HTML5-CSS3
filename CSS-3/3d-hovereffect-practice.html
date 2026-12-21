@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>3D Hover Card</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    }
+
+    body {
+      min-height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      background: #0f172a;
+      color: #100f0f;
+    }
+    .card-container {
+      perspective: 1000px;
+    }
+    .card {
+      width: 300px;
+      padding: 28px;
+      border-radius: 18px;
+      background: linear-gradient(145deg, #1e293b, #0f172a);
+      border: 1px solid rgba(255, 255, 255, 0.1);
+      box-shadow: 0 20px 40px rgba(0, 0, 0, 0.5);
+      transform-style: preserve-3d;
+      transition: transform 0.5s cubic-bezier(0.23, 1, 0.32, 1), box-shadow 0.5s ease;
+      cursor: pointer;
+    }
+    .card-container:hover .card {
+      transform: rotateY(15deg) rotateX(10deg) translateY(-10px);
+      box-shadow: -20px 25px 50px rgba(56, 189, 248, 0.2);
+      border-color: rgba(56, 189, 248, 0.5);
+    }
+    .card h2 {
+      font-size: 24px;
+      margin-bottom: 12px;
+      color: #38bdf8;
+      transform: translateZ(40px);
+      transition: transform 0.4s ease;
+    }
+    .card p {
+      font-size: 14px;
+      line-height: 1.6;
+      color: #cbd5e1;
+      margin-bottom: 24px;
+      transform: translateZ(25px);
+    }
+    .card button {
+      padding: 10px 22px;
+      border: none;
+      border-radius: 8px;
+      background: #38bdf8;
+      color: #0f172a;
+      font-weight: 600;
+      font-size: 14px;
+      cursor: pointer;
+      transform: translateZ(50px);
+      transition: background 0.3s ease, transform 0.3s ease;
+    }
+    .card button:hover {
+      background: #7dd3fc;
+      transform: translateZ(60px) scale(1.05);
+    }
+  </style>
+</head>
+<body>
+  <div class="card-container">
+    <div class="card">
+      <h2>3D Effect Card</h2>
+      <p>this is the small 3d card style created with the using of hover effect</p>
+      <button>Explore</button>
+    </div>
+  </div>
+
+</body>
+</html>
